@@ -1,0 +1,5 @@
+{
+  "key.spotifylyrics.open": "Otwórz ustawienia Spotify Lyrics",
+  "key.spotifylyrics.resync": "Piosenka od nowa (resync tekstu)",
+  "category.spotifylyrics": "Spotify Lyrics HUD"
+}
